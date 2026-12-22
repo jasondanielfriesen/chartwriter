@@ -5,6 +5,13 @@ A ChordPro lyric and chord chart editor for Mac, added to the Dock from Safari. 
 
 Files: `index.html`, `sw.js`, `manifest.json`, `CHANGELOG.md`.
 
+## v3: Mac redesign
+- Song library is now a sidebar, with All Songs and Recent (last 10 edited) tiles.
+- Write, Split and Preview views.
+- Slim toolbar: **Add** holds sections and converters; **Share** holds import, export, print and backup.
+- Chords and Format share a right panel that can be hidden.
+- Dimmed ChordPro tags in the editor and new layered dark mode.
+
 ## v2: Setlist look, editor dragging and verse copying
 - Same design as Setlist, with Classic, Forest and Ember themes in Auto, Light or Dark, and an interface size setting (⋯ menu).
 - Chords are highlighted in the editor and can be dragged between any two letters.
