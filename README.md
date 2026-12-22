@@ -5,6 +5,13 @@ A ChordPro lyric and chord chart editor for Mac, added to the Dock from Safari. 
 
 Files: `index.html`, `sw.js`, `manifest.json`, `CHANGELOG.md`.
 
+## v2: Setlist look, editor dragging and verse copying
+- Same design as Setlist, with Classic, Forest and Ember themes in Auto, Light or Dark, and an interface size setting (⋯ menu).
+- Chords are highlighted in the editor and can be dragged between any two letters.
+- Hold **Option** while dragging a placed chord to copy it.
+- A drop spot before each line's first letter adds an off-beat (lead-in) chord.
+- **Copy verse chords** applies one verse's chords to another, matched word by word.
+
 ## v1: First release
 
 ### Writing charts
